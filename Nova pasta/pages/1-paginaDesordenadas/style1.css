@@ -1,0 +1,101 @@
+*{
+    box-sizing: border-box;
+    padding: 0px;
+    margin: 0px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;  
+}
+body{
+    display: flex;
+    justify-content: center;
+    background-color: rgba(182, 181, 181, 0.37);
+}
+
+a{
+    text-decoration: none;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+h1{
+    font-family: monospace;
+    font-size: 30px;
+}
+
+#container{
+    width: 200vh;
+    height: auto;
+    padding-top: 30px;
+    padding-bottom: 30px ;
+    display: flex;
+    background-color: white;
+    justify-content: center;
+    text-align: center;
+    border-top: 5px solid #0f53ba80;
+    border-bottom: 5px solid rgba(15, 83, 186, 0.5);
+    border-left: 1px solid rgb(177, 172, 172);
+    border-right: 1px solid rgba(141, 137, 137, 0.253);
+}
+
+#progress{
+    width: 200vh;
+    height: 70px;
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-bottom: 1px solid rgba(197, 195, 195, 0.500);
+}
+
+.progressButton{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 310px;
+    height: 40px;
+    font-weight: bolder;
+}
+
+#tabelaAmostras div {
+    width: 80px;
+    height: 40px;
+    font-size: 18px;
+    font-family: monospace;
+    border: 1px solid black ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#buttonAddAmostra{
+    width: 200px;
+}
+
+#buttonVerCalculos{
+    width: 200px;
+}
+
+.buttonAmostra{
+    background-color: transparent;
+    padding: 7px;
+    border-radius: 10px;
+    font-size: large;
+    cursor: pointer;
+}
+.buttonAmostra:hover{
+    background-color: rgba(15, 83, 186, 0.300);
+    color: rgb(255, 255, 255);
+    transition: 0.5s;
+}
+
+#inserirAmostras{
+    display: flex;
+    padding-left: 100px;
+    padding-top: 60px;
+    justify-content: left;
+    gap: 200px;
+}
+
+#insercaoDasAmostras{
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: left;
+}
